@@ -1,0 +1,6 @@
+{
+  "name": "Momentum AI",
+  "description": "Student-focused agentic project planner with risk analysis, automated syllabus milestone extraction, and dynamic priority tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
